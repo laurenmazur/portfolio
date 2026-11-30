@@ -5,56 +5,400 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Lauren Mazur | Portfolio</title>
-  <meta name="description" content="Strategy, creative work, branding and CV of Lauren Mazur.">
+  <meta name="description" content="Meet Lauren Mazur and explore her work, creative projects, CV and contact information.">
 
   <!-- Fonts from Google Fonts (free): Inter Tight for everything -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="stylesheet" href="style.css?v=language-dialog-5">
 </head>
 
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
 
-  <main id="main">
-  <div class="hero">
-    <div class="stage">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="#top">Lauren Mazur</a>
+      <nav class="stage__nav" aria-label="Main">
+        <a class="pill-nav__link" href="#about">About</a>
+        <a class="pill-nav__link" href="#projects">Projects</a>
+        <a class="pill-nav__link" href="#cv">CV</a>
+        <a class="pill-nav__link" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-      <!-- Top left: your name and a live date and time (script.js fills these in) -->
-      <div class="stage__logo">
-        <h1 class="logo doodle-host"><a href="#top">Lauren Mazur</a><span class="doodle doodle--squiggle" aria-hidden="true"></span></h1>
-        <!-- EDIT: your job title, so recruiters see it straight away -->
-        <p class="clock" aria-hidden="true"><span id="date"></span><br><span id="time"></span></p>
+  <main id="main">
+    <section class="hero" aria-label="Introduction">
+      <div class="stage">
+        <div class="stage__logo">
+          <a class="logo stage__brand" href="#top">Lauren Mazur<span class="doodle doodle--squiggle" aria-hidden="true"></span></a>
+          <p class="clock" aria-hidden="true"><span id="date"></span><br><span id="time"></span></p>
+        </div>
+        <nav class="stage__nav stage__nav--hero" aria-label="Main">
+          <a class="pill-nav__link" href="#about">About</a>
+          <a class="pill-nav__link" href="#projects">Projects</a>
+          <a class="pill-nav__link" href="#cv">CV</a>
+          <a class="pill-nav__link" href="#contact">Contact</a>
+        </nav>
+
+        <p class="note note--left">hi! i'm a…<span class="doodle doodle--arrow" aria-hidden="true"></span></p>
+        <p class="note note--right">living &amp; working in <span class="circled">New York, NY<span class="doodle doodle--oval" aria-hidden="true"></span></span></p>
+
+        <ul class="tags">
+          <li class="tag tag--1"><span>Strategist</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--2"><span>Creative</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--3"><span>Human centered</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--4"><span>Storyteller</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--5"><span>Connector</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--6"><span>Analytical</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--7"><span>Curious</span><span class="tag__star" aria-hidden="true">★</span></li>
+          <li class="tag tag--8"><span>Adaptable</span><span class="tag__star" aria-hidden="true">★</span></li>
+        </ul>
+
+        <img class="stage__portrait" src="portrait-cobalt.png" width="1122" height="1402"
+             alt="Line drawing portrait of Lauren, laughing">
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <figure class="about__portrait">
+        <img src="portrait-about.png" width="1122" height="1402"
+             alt="Line drawing portrait of Lauren with long hair, hoop earrings and an L necklace">
+      </figure>
+
+      <div class="about__text">
+        <h1 class="hand-title doodle-host">about me<span class="doodle doodle--burst" aria-hidden="true"></span></h1>
+        <p>Born in Boston and raised in Scottsdale, Arizona, I moved to Cork, Ireland, for school and
+           university before heading to Dublin to start my career at Accenture. Three years later,
+           I traded Dublin for New York and took a bite out of the Big Apple. I'm now a Senior
+           Consultant at CrossCountry Consulting, working with asset management clients to implement
+           new technologies and platforms.</p>
+
+        <p>Outside of work, I'm usually running, at the gym, hunting down an iced
+           latte, walking someone else's dog, reading, scrolling Pinterest or filming and editing
+           videos to feed my creative side. I'm a people person who thrives on being around others,
+           bringing people together and always having something on the go. Add in some stereotypical
+           eldest-daughter energy, Type A tendencies and an overambitious to-do list, and I'm pretty
+           much in my element.</p>
+
+        <figure class="journey">
+          <img src="journey-map.png" width="1536" height="768"
+               alt="Illustrated route from Scottsdale to Cork, Dublin, and New York, with a cactus and coyote in Arizona, the Brooklyn Bridge in New York, and Irish countryside illustrations">
+        </figure>
+
+        <h2 class="hand-title doodle-host">what i do<span class="doodle doodle--underline" aria-hidden="true"></span></h2>
+        <p>Right now I lead operational and implementation strategy for a $25M enterprise
+           technology transformation, and I built an AI-powered dashboard that tracks growth
+           opportunities and business development performance. I also support go-to-market
+           and growth for an early-stage consumer brand, and I'm happiest where strategy meets
+           something creative.</p>
+
+        <h2 class="hand-title doodle-host">tools<span class="doodle doodle--squiggle" aria-hidden="true"></span></h2>
+        <ul class="tools">
+          <li>Excel</li>
+          <li>Google Sheets</li>
+          <li>SQL</li>
+          <li>Salesforce</li>
+          <li>AWS Cloud</li>
+          <li>Figma</li>
+          <li>GitHub</li>
+        </ul>
+
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="hand-title hand-title--big doodle-host">projects<span class="doodle doodle--underline" aria-hidden="true"></span></h2>
+      <p class="section__intro">A few things I've worked on, both at work and on my own time.</p>
+
+      <div class="projects__group">
+        <h3 class="hand-title projects__subhead">Corporate</h3>
+        <p class="section__intro">Projects from my roles at CrossCountry Consulting and Accenture.</p>
+        <div class="work-grid">
+          <article class="tile tile--7 tile--butter">
+            <div class="tile__media">CrossCountry Consulting</div>
+            <h4 class="tile__title">Enterprise technology transformation</h4>
+            <p class="tile__text">Supporting a $25M transformation for 10,000+ users and building an AI-powered dashboard to track growth opportunities and commercial performance.</p>
+            <p class="tile__year">CrossCountry Consulting · 2025–present</p>
+          </article>
+          <article class="tile tile--5 tile--cobalt">
+            <div class="tile__media">Accenture</div>
+            <h4 class="tile__title">Policy &amp; infrastructure transformation</h4>
+            <p class="tile__text">Helped lead a policy transformation across 26 product areas and 30+ stakeholders, translating 400+ requirements into infrastructure redesign recommendations.</p>
+            <p class="tile__year">Accenture · 2022–2025</p>
+          </article>
+        </div>
       </div>
 
-      <!-- Top right: the pill menu (hover or tab to a link to highlight it) -->
-      <nav class="stage__nav" aria-label="Main">
-        <a class="pill-nav__link" href="about.html">About</a>
-        <a class="pill-nav__link" href="work.html">Work</a>
-        <a class="pill-nav__link" href="branding.html">Branding</a>
-        <a class="pill-nav__link" href="youtube.html">YouTube</a>
-        <a class="pill-nav__link" href="cv.html">CV</a>
-        <a class="pill-nav__link" href="contact.html">Contact</a>
-      </nav>
+      <div class="projects__group">
+        <h3 class="hand-title projects__subhead">Creative projects</h3>
+        <p class="section__intro">A selection of strategy and creative projects I've taken on outside my 9-to-5.</p>
+        <div class="work-grid">
+          <button class="tile tile--6 tile--butter language-tile" type="button" aria-haspopup="dialog" aria-controls="language-dialog">
+            <div class="tile__media"><img src="polish-practice.png" width="768" height="768" alt="Polish Practice: an illustrated language-learning app concept"></div>
+            <h4 class="tile__title">Language Learning, Tailored</h4>
+            <p class="tile__text">Turning class notes into personalised vocabulary, grammar and conversation practice.</p>
+          </button>
+          <article class="tile tile--6 tile--sky">
+            <div class="tile__media">Replace with an image</div>
+            <h4 class="tile__title">Brand name</h4>
+            <p class="tile__text">One sentence on the brand and what you did for it.</p>
+            <p class="tile__year">2026</p>
+          </article>
+          <article class="tile tile--6 tile--butter">
+            <div class="tile__media">Replace with an image</div>
+            <h4 class="tile__title">Brand name</h4>
+            <p class="tile__text">One sentence on the brand and what you did for it.</p>
+            <p class="tile__year">2025</p>
+          </article>
+          <article class="tile tile--6 tile--pink">
+            <div class="tile__media">Replace with an image</div>
+            <h4 class="tile__title">Brand name</h4>
+            <p class="tile__text">One sentence on the brand and what you did for it.</p>
+            <p class="tile__year">2025</p>
+          </article>
+        </div>
 
-      <!-- The handwritten notes either side of the portrait -->
-      <p class="note note--left">hi! i'm a…<span class="doodle doodle--arrow" aria-hidden="true"></span></p>
-      <p class="note note--right">living and working in <span class="circled">New York, NY<span class="doodle doodle--oval" aria-hidden="true"></span></span><span class="note__route">scottsdale → cork → dublin → new york</span></p>
+        <div class="projects__subgroup" id="videos">
+          <div class="cv__head">
+            <h4 class="hand-title projects__subhead">On YouTube</h4>
+            <a class="sticker sticker--butter" href="https://www.youtube.com/@laurenmzr">Visit the channel</a>
+          </div>
+          <p class="section__intro">I film and edit videos to feed my creative side. Here's the latest.</p>
+          <div class="videos">
+            <a class="video video--link" href="https://youtu.be/gyYPnY2TwNs">
+              <img src="https://img.youtube.com/vi/gyYPnY2TwNs/maxresdefault.jpg" alt="Watch april showers bring... heatwaves apparently? on YouTube">
+              <span class="video__play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 L12 7 L0 14 Z" fill="currentColor"/></svg>Watch</span>
+            </a>
+            <a class="video video--link" href="https://youtu.be/7hCkRSFYMI4">
+              <img src="https://img.youtube.com/vi/7hCkRSFYMI4/maxresdefault.jpg" alt="Watch seachtain sa bhaile on YouTube">
+              <span class="video__play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 L12 7 L0 14 Z" fill="currentColor"/></svg>Watch</span>
+            </a>
+            <a class="video video--link" href="https://youtu.be/U9Yd6bYrBPo">
+              <img src="https://img.youtube.com/vi/U9Yd6bYrBPo/maxresdefault.jpg" alt="Watch i think this is called living on YouTube">
+              <span class="video__play"><svg width="12" height="14" viewBox="0 0 12 14" aria-hidden="true"><path d="M0 0 L12 7 L0 14 Z" fill="currentColor"/></svg>Watch</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      <!-- The five words dotted around you. Change the text, keep the star. -->
-      <ul class="tags">
-        <li class="tag tag--1"><span>Strategist</span><span class="tag__star" aria-hidden="true">★</span></li>
-        <li class="tag tag--2"><span>Creative</span><span class="tag__star" aria-hidden="true">★</span></li>
-        <li class="tag tag--3"><span>Human</span><span class="tag__star" aria-hidden="true">★</span></li>
-        <li class="tag tag--4"><span>Storyteller</span><span class="tag__star" aria-hidden="true">★</span></li>
-        <li class="tag tag--5"><span>Connector</span><span class="tag__star" aria-hidden="true">★</span></li>
-      </ul>
+    <dialog class="language-dialog" id="language-dialog" aria-labelledby="language-dialog-title">
+      <div class="language-dialog__inner">
+        <button class="language-dialog__close" type="button" aria-label="Close language app preview">&times;</button>
+        <header class="language-dialog__header">
+          <p class="language-dialog__eyebrow">A little language-learning concept</p>
+          <h2 id="language-dialog-title">Your lessons. Your language app.</h2>
+          <p>Class notes in. Personalised practice.</p>
+        </header>
 
-      <!-- Your drawing, in cobalt lines on white -->
-      <img class="stage__portrait" src="portrait-cobalt.png" width="1122" height="1402"
-           alt="Line drawing portrait of Lauren, laughing">
+        <div class="language-preview">
+          <section class="language-notes" aria-labelledby="language-notes-title">
+            <div class="language-step">
+              <span class="language-step__number">1</span>
+              <div>
+                <h3 id="language-notes-title">Upload class notes</h3>
+                <p>Add your notes from each lesson with your teacher.</p>
+              </div>
+            </div>
+            <div class="lesson-note">
+              <span class="lesson-note__clip" aria-hidden="true"></span>
+              <h4>Lekcja 4</h4>
+              <ul>
+                <li>daily routine</li>
+                <li>verb: wstawać</li>
+                <li>numbers 10–20</li>
+                <li>conversation: what time?</li>
+              </ul>
+              <span class="lesson-note__upload" aria-hidden="true">↑ &nbsp; Upload notes</span>
+            </div>
+            <div class="language-benefit">
+              <span aria-hidden="true">◷</span>
+              <p><strong>Updates weekly</strong><br>New vocab, verbs and topics from your latest lesson.</p>
+            </div>
+            <div class="language-benefit">
+              <span aria-hidden="true">◎</span>
+              <p><strong>Aligned with your teacher</strong><br>Study what you're actually learning in class.</p>
+            </div>
+          </section>
+
+          <section class="language-phone" aria-label="Language app topic screen">
+            <div class="language-phone__notch" aria-hidden="true"></div>
+            <div class="language-phone__status"><span>9:41</span><span>● &nbsp;◖</span></div>
+            <div class="language-phone__level"><span>🇵🇱</span><span>A1</span><span>＋</span><span>⌄</span></div>
+            <p class="language-phone__kicker">Practise</p>
+            <h3>Topics</h3>
+            <ul class="language-topic-list">
+              <li><span aria-hidden="true">▤</span><span><strong>Vocabulary</strong><small>1118 words from your notes</small></span><b>›</b></li>
+              <li><span aria-hidden="true">↔</span><span><strong>Verbs</strong><small><span class="language-new"><span class="tag__star" aria-hidden="true">★</span><strong>NEW</strong></span>Past tense</small></span><b>›</b></li>
+              <li><span aria-hidden="true">123</span><span><strong>Numbers &amp; time</strong><small>Dates, time, quantities</small></span><b>›</b></li>
+              <li><span aria-hidden="true">◯</span><span><strong>Conversation</strong><small>Everyday phrases</small></span><b>›</b></li>
+            </ul>
+            <div class="language-phone__tabs"><span>⌂<small>Topics</small></span><span>▥<small>Review</small></span><span>▤<small>Notes</small></span></div>
+          </section>
+
+          <section class="language-practice" aria-labelledby="language-practice-title">
+            <div class="language-step">
+              <span class="language-step__number">2</span>
+              <div>
+                <h3>Choose a topic</h3>
+                <p>Revise exactly what you need, when you need it.</p>
+              </div>
+            </div>
+            <ul class="language-topic-chips" aria-label="Practice topic examples">
+              <li>▤ &nbsp; Vocab</li><li>↔ &nbsp; Verbs</li>
+              <li>123 &nbsp; Numbers</li><li>◯ &nbsp; Conversation</li>
+            </ul>
+            <div class="language-step language-step--study">
+              <span class="language-step__number">3</span>
+              <div>
+                <h3 id="language-practice-title">Study + practise</h3>
+                <p>Review your notes, then test yourself with targeted quizzes and instant feedback.</p>
+              </div>
+            </div>
+            <div class="language-quiz">
+              <p>Verbs · past tense</p>
+              <h4>wstałam means…</h4>
+              <ul>
+                <li class="is-correct">I got up <span aria-label="correct answer">✓</span></li>
+                <li>I go to sleep</li>
+                <li>I eat</li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+    </dialog>
+
+    <section id="cv" class="band band--tint">
+      <div class="section">
+        <div class="cv__head">
+          <h2 class="hand-title hand-title--big doodle-host">cv<span class="doodle doodle--squiggle" aria-hidden="true"></span></h2>
+          <a class="sticker sticker--butter sticker--large" href="cv.pdf" download>Download CV (PDF)</a>
+        </div>
+
+        <div class="cv2">
+          <div class="cv2__top">
+            <div>
+              <p class="cv2__name">Lauren Mazur</p>
+              <p class="cv2__role">Senior Consultant, Business Transformation</p>
+            </div>
+            <figure class="cv2__photo">
+              <div class="cv2__frame">
+                <img src="photo-lauren.jpg" width="900" height="881" alt="Photo of Lauren smiling">
+              </div>
+              <span class="doodle doodle--squiggle" aria-hidden="true"></span>
+            </figure>
+          </div>
+
+          <div class="cv2__cols">
+            <div class="cv2__left">
+              <div>
+                <h3 class="cv2__h">about me</h3>
+                <p>Strategy and operations consultant by day, creative project enthusiast by night.
+                   I work with asset management clients to bring new technologies and platforms to life.
+                   Based in NYC, with a soft spot for consumer brands, creative strategy and turning
+                   ideas into action.</p>
+              </div>
+              <div>
+                <h3 class="cv2__h">things i'm good at</h3>
+                <ul class="plain good">
+                  <li>Making complex things make sense</li>
+                  <li>Strategy &amp; getting things done</li>
+                  <li>Bringing people and ideas together</li>
+                  <li>Turning data into decisions</li>
+                  <li>Building things from the ground up</li>
+                  <li>Organising (it's the eldest daughter in me)</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="cv2__h">tools of the trade</h3>
+                <p>Excel &amp; Google Sheets · SQL · Salesforce · AWS Cloud · Figma · GitHub</p>
+              </div>
+              <div>
+                <h3 class="cv2__h">languages</h3>
+                <p>Spanish · French · Polish</p>
+                <p class="cv2__note">Still working on all three.</p>
+              </div>
+              <div>
+                <h3 class="cv2__h">outside of work</h3>
+                <ul class="plain">
+                  <li>Running (3 half marathons, 1 marathon)</li>
+                  <li>Next up: Philadelphia Marathon (Nov 2026), NYC Marathon (Nov 2027 and Nov 2028)</li>
+                  <li>HYROX (4 competitions), including Valencia and Málaga in doubles (March 2024)</li>
+                </ul>
+              </div>
+              <div>
+                <h3 class="cv2__h">contact</h3>
+                <p class="cv2__contact">New York, NY<br>
+                  <a href="mailto:laurenomazur@gmail.com">laurenomazur@gmail.com</a></p>
+              </div>
+            </div>
+
+            <div class="cv2__right">
+              <div>
+                <h3 class="cv2__h">the work stuff</h3>
+                <article class="xp">
+                  <h4 class="xp__role">Senior Consultant, Business Transformation</h4>
+                  <p class="xp__where"><span class="company">CrossCountry Consulting<span class="doodle doodle--oval" aria-hidden="true"></span></span> · Sept 2025–Present</p>
+                  <p class="xp__text">Helping asset management clients navigate the world of enterprise technology and transformation.</p>
+                  <ul class="cv-list">
+                    <li>Working on a <span class="circled">$25M<span class="doodle doodle--oval" aria-hidden="true"></span></span> technology transformation supporting 10,000+ users.</li>
+                    <li>Building an AI-powered insights dashboard to identify growth opportunities and track commercial performance.</li>
+                    <li>Supporting business development and helping turn ideas into new opportunities.</li>
+                  </ul>
+                </article>
+                <article class="xp">
+                  <h4 class="xp__role">Brand Strategy &amp; Operations</h4>
+                  <p class="xp__where"><span class="company">Chilled Bean Co<span class="doodle doodle--underline" aria-hidden="true"></span></span> · Oct 2024–Present</p>
+                  <p class="xp__text">A creative side project bringing together my love of consumer brands, coffee and building things.</p>
+                  <ul class="cv-list">
+                    <li>Working on go-to-market strategy, customer acquisition and market analysis.</li>
+                    <li>Exploring ways to grow the brand, connect with customers and bring new ideas to life.</li>
+                  </ul>
+                </article>
+                <article class="xp">
+                  <h4 class="xp__role">Strategy &amp; Operations Specialist</h4>
+                  <p class="xp__where"><span class="company">Accenture<span class="doodle doodle--burst" aria-hidden="true"></span></span> · Dublin · Jul 2022–Aug 2025</p>
+                  <p class="xp__text">Three years working at the intersection of business, technology and operations for a global technology client.</p>
+                  <ul class="cv-list">
+                    <li>Helped lead a policy transformation spanning 26 product areas and 30+ stakeholders.</li>
+                    <li>Turned <span class="circled">400+<span class="doodle doodle--oval" aria-hidden="true"></span></span> business and technical requirements into recommendations for infrastructure redesign.</li>
+                    <li>Built reporting, forecasting and governance frameworks to help teams make better decisions.</li>
+                  </ul>
+                  <p class="xp__text xp__extra"><strong>A little extra:</strong> Community Lead for Accenture's graduate programme,
+                    helping welcome 60+ new graduates each year through orientation, events and integration.
+                    Basically, making sure everyone felt at home while putting my love of organising things to good use.</p>
+                  <p class="xp__award"><span class="award__star" aria-hidden="true">★</span> Accenture Delivery Star Award</p>
+                </article>
+              </div>
+              <div>
+                <h3 class="cv2__h">the academic stuff</h3>
+                <article class="xp">
+                  <h4 class="xp__role">Bachelor of Commerce · Banking &amp; Finance</h4>
+                  <p class="xp__where"><span class="company">University College Cork<span class="doodle doodle--squiggle" aria-hidden="true"></span></span> · May 2022</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="band band--cobalt">
+      <div class="section">
+        <h2 class="hand-title hand-title--big hand-title--oval doodle-host">say hi!<span class="doodle doodle--oval" aria-hidden="true"></span></h2>
+        <a class="contact__email" href="mailto:laurenomazur@gmail.com">laurenomazur@gmail.com</a>
+        <div class="contact__links">
+          <a class="sticker sticker--pink" href="https://www.linkedin.com/in/your-name">LinkedIn</a>
+          <a class="sticker sticker--butter" href="https://www.youtube.com/@laurenmzr">YouTube</a>
+        </div>
+      </div>
+    </section>
     </div>
   </div>
   </main>
@@ -64,6 +408,6 @@
     <a href="#top">Back to top</a>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=language-dialog-2"></script>
 </body>
 </html>
