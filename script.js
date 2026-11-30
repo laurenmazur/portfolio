@@ -17,3 +17,22 @@ if (dateEl && timeEl) {
   tick();
   setInterval(tick, 1000);
 }
+
+const languageDialog = document.getElementById('language-dialog');
+const languageTile = document.querySelector('.language-tile');
+
+if (languageDialog instanceof HTMLDialogElement && languageTile instanceof HTMLButtonElement) {
+  const closeButton = languageDialog.querySelector('.language-dialog__close');
+
+  languageTile.addEventListener('click', () => languageDialog.showModal());
+  closeButton?.addEventListener('click', () => languageDialog.close());
+  languageDialog.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      languageDialog.close();
+    }
+  });
+  languageDialog.addEventListener('click', (event) => {
+    if (event.target === languageDialog) languageDialog.close();
+  });
+}
